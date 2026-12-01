@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "z3c.caching"
-version = "4.1.dev0"
+version = "4.1"
 description = "Caching infrastructure for web apps"
 license = "ZPL-2.1"
 classifiers = [
