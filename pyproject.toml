@@ -7,6 +7,52 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+[project]
+name = "z3c.caching"
+version = "4.1.dev0"
+description = "Caching infrastructure for web apps"
+license = "ZPL-2.1"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dynamic = ["readme"]
+requires-python = ">=3.11"
+authors = [
+    {name = "Wichert Akkerman",email = "zope-dev@zope.dev"},
+]
+maintainers = [
+    {name = "Plone Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+dependencies = [
+    "zope.browser",
+    "zope.component",
+    "zope.event",
+    "zope.interface>=3.8.0",
+    "zope.schema",
+    "zope.lifecycleevent",
+]
+keywords = ["zope", "caching"]
+
+[project.optional-dependencies]
+zcml = ["zope.configuration"]
+test = ["zope.configuration"]
+
+[project.urls]
+Source = "https://github.com/zopefoundation/z3c.caching"
+Issues = "https://github.com/zopefoundation/z3c.caching/issues"
+Changelog = "https://raw.githubusercontent.com/zopefoundation/z3c.caching/master/CHANGES.rst"
+
 [tool.coverage.run]
 branch = true
 source = ["z3c.caching"]
@@ -29,3 +75,11 @@ exclude_lines = [
 
 [tool.coverage.html]
 directory = "parts/htmlcov"
+
+[tool.setuptools.dynamic]
+readme = {file = ["README.rst", "CHANGES.rst"]}
+
+[tool.zest-releaser]
+create-wheel = false
+extra-message = ""
+upload-pypi = false
