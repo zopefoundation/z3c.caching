@@ -63,7 +63,7 @@ Changelog
 2.0a1 - April 22, 2010
 ----------------------
 
-* Added `Purge`` event and ``IPurgeable` and ``IPurgePaths`` interfaces.
+* Added ``Purge`` event and ``IPurgeable`` and ``IPurgePaths`` interfaces.
   Although this package doesn't provide any purging support, it is convenient
   to keep the interfaces necessary for other packages to describe their cache
   purging behaviour here. This allows a relatively harmless dependency on
